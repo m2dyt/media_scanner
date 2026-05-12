@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -DNDEBUG CMakeFiles/media_scanner.dir/main.cpp.o -o media_scanner  -lstdc++fs 

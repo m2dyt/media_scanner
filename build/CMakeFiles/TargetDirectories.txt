@@ -1,0 +1,7 @@
+/mnt/c/proga/projects/idro1(4)/media_scanner/build/CMakeFiles/media_scanner.dir
+/mnt/c/proga/projects/idro1(4)/media_scanner/build/CMakeFiles/edit_cache.dir
+/mnt/c/proga/projects/idro1(4)/media_scanner/build/CMakeFiles/rebuild_cache.dir
+/mnt/c/proga/projects/idro1(4)/media_scanner/build/CMakeFiles/list_install_components.dir
+/mnt/c/proga/projects/idro1(4)/media_scanner/build/CMakeFiles/install.dir
+/mnt/c/proga/projects/idro1(4)/media_scanner/build/CMakeFiles/install/local.dir
+/mnt/c/proga/projects/idro1(4)/media_scanner/build/CMakeFiles/install/strip.dir
